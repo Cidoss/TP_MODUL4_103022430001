@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{71FADDF5-0213-8F83-6D0C-681F0118CDE4}|TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj|solutionrelative:tp_modul4_103022430001\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{71FADDF5-0213-8F83-6D0C-681F0118CDE4}|TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj|d:\\rekapan materi semester\\sem 4\\tugas\\konstruksi\\tp\\tp_modul4_103022430001\\tp_modul4_103022430001\\doormachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71FADDF5-0213-8F83-6D0C-681F0118CDE4}|TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj|solutionrelative:tp_modul4_103022430001\\doormachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{71FADDF5-0213-8F83-6D0C-681F0118CDE4}|TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj|d:\\rekapan materi semester\\sem 4\\tugas\\konstruksi\\tp\\tp_modul4_103022430001\\tp_modul4_103022430001\\kodepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71FADDF5-0213-8F83-6D0C-681F0118CDE4}|TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj|solutionrelative:tp_modul4_103022430001\\kodepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,6 +35,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "DoorMachine.cs",
+              "DocumentMoniker": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\DoorMachine.cs",
+              "RelativeDocumentMoniker": "TP_MODUL4_103022430001\\DoorMachine.cs",
+              "ToolTip": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\DoorMachine.cs",
+              "RelativeToolTip": "TP_MODUL4_103022430001\\DoorMachine.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T10:30:18.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL4_103022430001\\Program.cs",
+              "ToolTip": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\Program.cs",
+              "RelativeToolTip": "TP_MODUL4_103022430001\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:10:02.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "kodePos.cs",
               "DocumentMoniker": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\kodePos.cs",
               "RelativeDocumentMoniker": "TP_MODUL4_103022430001\\kodePos.cs",
@@ -43,28 +73,14 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\Program.cs",
-              "RelativeDocumentMoniker": "TP_MODUL4_103022430001\\Program.cs",
-              "ToolTip": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\Program.cs",
-              "RelativeToolTip": "TP_MODUL4_103022430001\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T03:10:02.343Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "TP_MODUL4_103022430001",
               "DocumentMoniker": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj",
               "RelativeDocumentMoniker": "TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj",
               "ToolTip": "D:\\rekapan materi semester\\Sem 4\\tugas\\Konstruksi\\TP\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj",
               "RelativeToolTip": "TP_MODUL4_103022430001\\TP_MODUL4_103022430001.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-15T03:18:43.781Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T03:18:43.781Z"
             }
           ]
         }

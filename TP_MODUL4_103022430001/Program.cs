@@ -6,11 +6,20 @@ class Program
     static void Main(string[] args){
         kodePos objKodePos = new kodePos();
 
-        string kel = "Batununggal";
-        string hasil = objKodePos.getKodePos(kel);
+        Console.Write("Masukkan nama kelurahan: ");
+        string inputKelurahan = Console.ReadLine();
 
-        Console.WriteLine($"Kelurahan: {kel}");
-        Console.WriteLine($"kodePos  : {hasil}");
+        string hasil = objKodePos.getKodePos(inputKelurahan);
+        Console.WriteLine($"Kode Pos {inputKelurahan}: {hasil}");
+
+        Console.WriteLine();
+
+        DoorMachine pintu = new DoorMachine();
+
+        Console.Write("Masukkan perintah : ");
+        string input = Console.ReadLine();
+
+        pintu.jalankanAksi(input); 
 
         Console.ReadLine();
           
